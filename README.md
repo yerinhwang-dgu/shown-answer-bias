@@ -73,3 +73,7 @@ The first command prints the measures of one model for every condition and remed
 
 - [HealthBench](https://huggingface.co/datasets/openai/healthbench) (MIT) and [PRBench](https://huggingface.co/datasets/ScaleAI/PRBench) (CC BY 4.0). Their text is not included here.
 - `RAR` and `RRD` in `src/prompts.py` are the prompts published in the appendices of [Rubrics as Rewards](https://arxiv.org/abs/2507.17746) and [RRD](https://arxiv.org/abs/2602.05125) (both CC BY 4.0). Only the slots for the question and the answers were filled in.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The tasks and answers in `data/` are released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The published prompts listed under Sources keep their original license.
